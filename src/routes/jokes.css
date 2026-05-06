@@ -1,0 +1,52 @@
+/* Page */
+.jokes-page {
+  min-height: 100vh;
+ background-color: #fde8d0;
+  background-image: 
+    url("https://www.transparenttextures.com/patterns/cubes.png");
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Header */
+.jokes-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.jokes-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #222;
+}
+
+.jokes-subtitle {
+  font-size: 14px;
+  color: #444;
+}
+
+/* Grid */
+.jokes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 260px);
+  gap: 24px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .jokes-grid {
+    grid-template-columns: repeat(2, 260px);
+  }
+}
+
+@media (max-width: 600px) {
+  .jokes-grid {
+    grid-template-columns: repeat(1, 260px);
+  }
+
+  .jokes-title {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,59 @@
+/* NAVBAR */
+
+.app-navbar {
+  position: fixed;
+  left:40%;
+  top: 2%;
+  z-index: 100;
+  width:20rem;
+  border-radius:20rem ;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 16px 24px;
+  /* 🔥 Adaptive Glass Background */
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  /* 🔥 Border (adaptive) */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  /* 🔥 Shape */
+  border-radius: 999px;
+
+  /* 🔥 Shadow for contrast */
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* LINKS */
+.nav-link {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #94a3b8;
+
+  padding: 6px 12px;
+  border-radius: 8px;
+
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.nav-link:hover {
+  color: #000;
+  background: rgba(255,255,255,0.08);
+}
+
+/* ACTIVE LINK */
+.nav-link.active {
+  color: #fff;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  box-shadow: 0 4px 12px rgba(99,102,241,0.4);
+}
+
+/* Divider */
+.app-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+}

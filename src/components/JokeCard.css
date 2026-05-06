@@ -1,0 +1,37 @@
+.joke-card {
+  width: 260px;
+  padding: 20px;
+  border-radius: 20px;
+
+  background: linear-gradient(135deg, #fff7ed, #ffe4e6);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+
+  text-align: center;
+  position: relative;
+
+  transition: transform 0.3s ease;
+}
+
+.joke-card:hover {
+  transform: rotate(-2deg) scale(1.05);
+}
+
+/* Emoji top */
+.joke-card__emoji {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Text */
+.joke-card__text {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* Author */
+.joke-card__author {
+  font-size: 12px;
+  color: #777;
+}
