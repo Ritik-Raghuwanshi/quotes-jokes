@@ -1,16 +1,66 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Jokes & Quotes Viewer
 
-Currently, two official plugins are available:
+Lightweight React app (Vite) to browse jokes and quotes with simple cards and routes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live Demo:** Not included — run locally following instructions below.
 
-## React Compiler
+**Tech:** React, Vite, CSS modules (simple components)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Highlights:**
+- **Two tabs:** Jokes and Quotes routes
+- **Reusable cards:** `JokeCard` and `QuoteCard` components
+- **Small API layer:** `src/api/jokes.api.js` and `src/api/quotes.api.js`
 
-## Expanding the ESLint configuration
+**Quick Start**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Run the development server
+
+```bash
+npm run dev
+```
+
+3. Open the app at the address printed by Vite (usually http://localhost:5173)
+
+**Build**
+
+```bash
+npm run build
+```
+
+**Project Structure (key files)**
+
+- `index.html` — Vite entry
+- `vite.config.js` — Vite config
+- `src/main.jsx` — App bootstrap and router
+- `src/routes/__root.jsx` — Root layout
+- `src/routes/jokes.jsx` — Jokes route view
+- `src/routes/quotes.jsx` — Quotes route view
+- `src/components/JokeCard.jsx` — Joke card component
+- `src/components/QuoteCard.jsx` — Quote card component
+- `src/api/jokes.api.js` — Jokes fetching helpers
+- `src/api/quotes.api.js` — Quotes fetching helpers
+
+**How it works**
+
+- Routes load lists of items via the small API helpers in `src/api/`.
+- Each item is rendered by its card component which contains markup and styles in the `components` folder.
+
+**Development notes**
+
+- Keep API helpers minimal and replace with real endpoints as needed.
+- Components use local CSS files (see `JokeCard.css`, `QuoteCard.css`).
+
+**Troubleshooting**
+
+- If the dev server fails to start, delete `node_modules` and run `npm install` again.
+- Check console for CORS or network issues when the APIs are remote.
+---
+
+
